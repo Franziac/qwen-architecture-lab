@@ -1,0 +1,5 @@
+A computer stores information in memory and performs operations on it. A processor executes instructions. A program defines the sequence of operations that the processor must perform. The amount of time needed depends on the number of operations, the memory system, and the hardware.
+
+A language model learns statistical relationships between tokens. It predicts a distribution over possible next tokens from the preceding context. A smaller model uses fewer parameters, but its predictions can become less accurate. Experiments must measure both the quality of predictions and the cost of computation.
+
+An experiment should have a control. Change one variable at a time and record all relevant settings. Repeat each measurement because hardware temperatures, system load, and initialization can affect performance. Compare measurements from the same hardware and the same workload.
